@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindBoost</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <h1>MindBoost</h1>
+    <p>Your calming daily wellness companion</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Daily Mood Journal</h2>
+      <label for="moodSlider">Mood score: <span id="moodValue">5</span>/10</label>
+      <input id="moodSlider" type="range" min="1" max="10" value="5" />
+      <textarea id="moodText" placeholder="How are you feeling today?"></textarea>
+      <button id="analyzeBtn">Get AI Advice</button>
+      <div id="aiResponse" class="response hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>Guided Breathing</h2>
+      <div class="breathing-circle" id="breathingCircle">Breathe</div>
+      <div class="controls">
+        <button id="startBreathing">Play</button>
+        <button id="stopBreathing">Pause</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Habit Tracker & Daily Goals</h2>
+      <ul id="goalsList"></ul>
+      <div class="progress-wrap">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+      <small id="streakText">0/3 completed</small>
+    </section>
+
+    <section class="card">
+      <h2>Daily Motivation</h2>
+      <blockquote id="quoteCard"></blockquote>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
